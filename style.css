@@ -7,20 +7,22 @@
   box-sizing: border-box;
   font-family: "Roboto", sans-serif;
 }
-body {
-  background-color: #e4e3e3;
-  height: 100vh;
-  display: flex;
-  flex-direction: column;
-}
+
 :root {
   --text-color: #000000;
-  --main-color: #c820fc;
+  --main-color: #2041fc;
   --bg-color: #ffffff;
   --border-color: #7a7a7a77;
   --bg-accent: #52525211;
   --btn-text: #ffffff;
   --box-schadow: 2px 2px 8px 2px #0000002c;
+
+  body {
+    background-color: #e4e3e3;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
 }
 
 /* Recicle */
@@ -37,7 +39,7 @@ body {
 
 .app-container {
   display: flex;
-  justify-content: space-around;
+  justify-content: center;
   gap: 1rem;
 }
 
@@ -62,7 +64,7 @@ body {
   padding: 2rem;
   border-bottom: solid 2px var(--border-color);
 }
-.artikel-container {
+.artikel-container-btn {
   background-color: var(--bg-accent);
   padding: 1rem 2rem;
   display: flex;
@@ -71,15 +73,15 @@ body {
   border: solid 2px var(--border-color);
   border-radius: 1rem;
 }
-.artikel-container:hover {
+.artikel-container-btn:hover {
   background-color: var(--border-color);
   border-color: var(--main-color);
 }
-.artikel-container:active {
+.artikel-container-btn:active {
   background-color: var(--main-color);
   color: var(--btn-text);
 }
-.artikel-container:active .price {
+.artikel-container-btn:active .price {
   color: var(--btn-text);
 }
 .display-operations {
@@ -116,4 +118,11 @@ body {
 }
 .gesamt-value {
   font-size: 1.5rem;
+}
+
+.orders {
+  width: 100%;
+  display: flex;
+  border-bottom: solid 1px var(--border-color);
+  justify-content: space-between;
 }
